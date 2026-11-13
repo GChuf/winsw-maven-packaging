@@ -3,13 +3,13 @@
   <groupId>com.sun.winsw</groupId>
   <artifactId>winsw</artifactId>
   <packaging>pom</packaging>
-  <version>2.9.1-SNAPSHOT</version>
+  <version>2.14.2-SNAPSHOT</version>
   <name>Windows Service Wrapper (WinSW)</name>
   <description>Maven packaging for Windows Service Wrapper</description>
-  <url>https://github.com/kohsuke/winsw/</url>
+  <url>https://github.com/winsw/winsw/</url>
    
   <properties>
-    <winsw.version>2.9.0</winsw.version>
+    <winsw.version>2.14.2</winsw.version>
   </properties>
   
   <licenses>
@@ -54,7 +54,7 @@
     <plugins>
       <plugin>
         <artifactId>maven-release-plugin</artifactId>
-        <version>3.0.1</version>
+        <version>3.3.1</version>
         <configuration>
           <releaseProfiles>release-verify-winsw-version</releaseProfiles>
         </configuration>
@@ -72,12 +72,8 @@
             <configuration>
               <tasks>
                 <mkdir dir="${project.build.directory}/bin/" />
-                <get src="https://github.com/winsw/winsw/releases/download/v${winsw.version}/WinSW.NET2.exe" dest="${project.build.directory}/bin/winsw.exe" />
-                <attachArtifact file="${project.build.directory}/bin/winsw.exe" type="exe" classifier="bin" />
-                <get src="https://github.com/winsw/winsw/releases/download/v${winsw.version}/WinSW.NET4.exe" dest="${project.build.directory}/bin/winsw4.exe" />
-                <attachArtifact file="${project.build.directory}/bin/winsw4.exe" type="exe" classifier="net4" />
-                <get src="https://github.com/winsw/winsw/releases/download/v${winsw.version}/WinSW.NET461.exe" dest="${project.build.directory}/bin/winsw461.exe" />
-                <attachArtifact file="${project.build.directory}/bin/winsw461.exe" type="exe" classifier="net461" />
+                <get src="https://github.com/winsw/winsw/releases/download/v${winsw.version}/WinSW.NET462.exe" dest="${project.build.directory}/bin/winsw462.exe" />
+                <attachArtifact file="${project.build.directory}/bin/winsw462.exe" type="exe" classifier="net462" />
               </tasks>
             </configuration>
           </execution>
